@@ -1,50 +1,31 @@
 # Mini Task Manager
 
-A simple and responsive task management app built with **React** and **Tailwind CSS**.  
-Simulates backend delays and random server errors using `setTimeout`.
+A small task manager built with **React**, **Context API** and **Tailwind CSS**.
 
----
+## Features
 
-## 📦 Getting Started
+- Add tasks and mark them as completed
+- Filter tasks with tabs
+- Notifications on user actions
+- Tasks are saved in `localStorage` and survive a page reload
+- Simulated server requests to work with async state
 
-<pre> bash
-# 1. Clone the repo
-git clone https://github.com/ShorSerj/mini-task-manager.git
-cd mini-task-manager
-  
-# 2. Install dependencies
+## Tech stack
+
+React · Vite · Tailwind CSS v4 · Context API · custom hooks · Prettier
+
+## Project structure
+
+```
+src/components/   TodoAdd, TodoList, FilterTabs, Notification
+src/context/      TodoContext, FilterContext
+src/hooks/        useTodo, useFilter
+src/utils/        localStorage helpers, fake API request
+```
+
+## Getting started
+
+```bash
 npm install
-
-# 3. Start development server
 npm run dev
-
-# 4. Visit in browser
-Check the terminal output — it will show something like:
-http://localhost:5173 </pre>
-
----
-
-## 🚀 Features
-
-- ⏳ Simulated API delays:
-  - Load tasks (~1s)
-  - Add tasks (~0.5s)
-  - Delete tasks (~0.5s)
-  - Toggle status (~0.3s)
-- 🔄 Task filtering: **All / Active / Completed**
-- 💾 Data persistence via `localStorage`
-- ⚠️ Random server error simulation
-- 🧭 Responsive layout
-- 🔁 Loading indicators & error messages
-
----
-
-## 🛠️ Tech Stack
-
-- ⚛️ **React (Hooks, Functional Components)**
-- 🎨 **Tailwind CSS**
-- ⚡ `setTimeout` to mock API behavior
-- 🧠 `localStorage` for storing tasks
-- 🛠️ Vite (or CRA – depending on setup)
-
-
+```
