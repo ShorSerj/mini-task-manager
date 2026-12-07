@@ -1,7 +1,7 @@
-import TodoList from "@/componetns/TodoList.jsx";
-import TodoAdd from "@/componetns/TodoAdd.jsx";
-import FilterTabs from "@/componetns/FilterTabs.jsx";
-import Notification from "@/componetns/Notification.jsx";
+import TodoList from "@/components/TodoList.jsx";
+import TodoAdd from "@/components/TodoAdd.jsx";
+import FilterTabs from "@/components/FilterTabs.jsx";
+import Notification from "@/components/Notification.jsx";
 
 function App() {
   return (
